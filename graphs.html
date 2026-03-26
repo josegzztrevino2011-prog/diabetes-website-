@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Graphs</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<style>
+body { background:black; color:white; font-family:Arial; }
+nav { text-align:center; padding:15px; }
+nav a { color:#60a5fa; margin:20px; }
+canvas { background:white; margin:20px; }
+</style>
+</head>
+
+<body>
+
+<nav>
+  <a href="index.html">Information</a>
+  <a href="graphs.html">Graphs</a>
+  <a href="quiz.html">Quiz</a>
+</nav>
+
+<h1 style="text-align:center;">📊 Diabetes Statistics</h1>
+
+<canvas id="chart1"></canvas>
+<canvas id="chart2"></canvas>
+
+<script>
+// Graph 1
+new Chart(document.getElementById('chart1'), {
+  type: 'bar',
+  data: {
+    labels: ['Healthy', 'Inactive', 'High Sugar'],
+    datasets: [{
+      label: 'Risk %',
+      data: [15, 60, 75]
+    }]
+  }
+});
+
+// Graph 2
+new Chart(document.getElementById('chart2'), {
+  type: 'pie',
+  data: {
+    labels: ['Diagnosed', 'Undiagnosed'],
+    datasets: [{
+      data: [80, 20]
+    }]
+  }
+});
+</script>
+
+</body>
+</html>

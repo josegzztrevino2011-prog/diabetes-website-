@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Type 2 Diabetes</title>
+
+<style>
+body { margin:0; font-family:Arial; color:white; }
+
+/* Background Video */
+video.bg {
+  position: fixed;
+  top:0; left:0;
+  width:100%; height:100%;
+  object-fit:cover;
+  z-index:-1;
+}
+
+.overlay {
+  position:fixed;
+  width:100%; height:100%;
+  background:rgba(0,0,0,0.7);
+  z-index:-1;
+}
+
+/* Nav */
+nav {
+  background:black;
+  padding:15px;
+  text-align:center;
+}
+nav a {
+  color:#60a5fa;
+  margin:20px;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+/* Header */
+header {
+  text-align:center;
+  padding:40px;
+}
+
+/* Title Video */
+.title-video {
+  width:100%;
+  max-height:250px;
+  object-fit:cover;
+  border-radius:10px;
+}
+
+/* Big Title */
+h1 {
+  font-size:70px;
+  color:#60a5fa;
+  text-shadow:0 0 20px #60a5fa;
+}
+
+section {
+  margin:20px;
+  padding:20px;
+  background:rgba(0,0,0,0.75);
+  border-radius:10px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Background -->
+<video class="bg" autoplay muted loop>
+  <source src="https://cdn.coverr.co/videos/coverr-doctor-checking-patient-5171/1080p.mp4">
+</video>
+<div class="overlay"></div>
+
+<!-- Nav -->
+<nav>
+  <a href="index.html">Information</a>
+  <a href="graphs.html">Graphs</a>
+  <a href="quiz.html">Quiz</a>
+</nav>
+
+<header>
+  <!-- Title Video -->
+  <video class="title-video" autoplay muted loop>
+    <source src="https://cdn.coverr.co/videos/coverr-medical-team-1608/1080p.mp4">
+  </video>
+
+  <h1>Type 2 Diabetes</h1>
+</header>
+
+<section>
+<h2>Description</h2>
+<p>Type 2 Diabetes is a chronic disease where the body cannot properly use insulin.</p>
+
+<h2>Effects</h2>
+<ul>
+<li>Heart disease</li>
+<li>Kidney failure</li>
+<li>Vision loss</li>
+<li>Nerve damage</li>
+</ul>
+
+<h2>Risk Factors</h2>
+<ul>
+<li>Poor diet</li>
+<li>Lack of exercise</li>
+<li>Obesity</li>
+</ul>
+</section>
+
+</body>
+</html>

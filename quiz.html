@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Quiz</title>
+
+<style>
+body { background:black; color:white; font-family:Arial; }
+nav { text-align:center; padding:15px; }
+nav a { color:#60a5fa; margin:20px; }
+
+button {
+  margin:5px;
+  padding:10px;
+  background:#60a5fa;
+  color:white;
+  border:none;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <a href="index.html">Information</a>
+  <a href="graphs.html">Graphs</a>
+  <a href="quiz.html">Quiz</a>
+</nav>
+
+<h1>🧠 Quiz</h1>
+
+<p>1. Type 2 Diabetes is:</p>
+<button onclick="check(this,true)">Noninfectious</button>
+<button onclick="check(this,false)">Infectious</button>
+
+<p>2. Main risk factor?</p>
+<button onclick="check(this,true)">Poor diet</button>
+<button onclick="check(this,false)">Water</button>
+
+<p>3. Prevention?</p>
+<button onclick="check(this,true)">Exercise</button>
+<button onclick="check(this,false)">Sleeping only</button>
+
+<p>4. Affected organ?</p>
+<button onclick="check(this,true)">Heart</button>
+<button onclick="check(this,false)">Hair</button>
+
+<p>5. Diabetes affects:</p>
+<button onclick="check(this,true)">Blood sugar</button>
+<button onclick="check(this,false)">Height</button>
+
+<script>
+function check(btn, correct){
+  btn.style.background = correct ? "green" : "red";
+}
+</script>
+
+</body>
+</html>
